@@ -1,0 +1,10 @@
+remitente,direccion_remitente,destinatario,direccion_destinatario,contenido,largo,ancho,alto,peso,peso_volumetrico
+Andrés Pérez,"Cl 78 # 45 - 15, Bogotá D.C., Cundinamarca","Laura Gómez","Av 55 # 12 - 30, Cali, Valle del Cauca",libros,60,30,25,1500,45000
+Sofía Hernández,"Av 30 # 25 - 20, Barranquilla, Atlántico","Juan Carlos Velez","Cl 10 # 80 - 5, Medellín, Antioquia","electrónica pequeña",30,20,15,800,9000
+Pedro Ramírez,"Av 20 # 10 - 50, Bucaramanga, Santander","María Fernanda Rojas","Cl 40 # 5 - 1, Cartagena, Bolívar",documentos,20,10,10,300,2000
+Roberto Sánchez,"Av 15 # 50 - 3, Pereira, Risaralda","Diana Carolina López","Cl 80 # 70 - 10, Manizales, Caldas",ropa,70,40,35,2500,98000
+Valentina Morales,"Cl 22 # 5 - 8, Cali, Valle del Cauca","Daniel Felipe Castro","Av 60 # 30 - 25, Bogotá D.C., Cundinamarca",juguetes,45,25,20,1200,22500
+Gabriela Rincón,"Av 90 # 60 - 22, Barranquilla, Atlántico","Miguel Ángel Pardo","Cl 5 # 15 - 40, Medellín, Antioquia","cds musicales",25,12,8,400,2400
+Jorge Luis Cano,"Av 45 # 22 - 3, Cartagena, Bolívar","Carolina Díaz","Cl 33 # 7 - 12, Bucaramanga, Santander",herramientas,50,20,40,4000,40000
+Esteban Quintero,"Cl 12 # 8 - 7, Manizales, Caldas","Isabella Vega","Av 75 # 50 - 18, Pereira, Risaralda",libros,30,15,18,950,8100
+Valeria Castro,"Av 8 # 3 - 9, Cali, Valle del Cauca","Santiago Montoya","Cl 60 # 40 - 11, Bogotá D.C., Cundinamarca",ropa,55,28,22,1800,33880
